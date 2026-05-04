@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ankita Portfolio</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+    --primary: #764ba2;
+    --secondary: #667eea;
+    --text: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(to right, var(--secondary), var(--primary));
+    color: var(--text);
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: white;
+}
+
+nav a.active {
+    border-bottom: 2px solid yellow;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+    color: white;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+}
+
+.typing {
+    border-right: 2px solid white;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0;
+    animation: typing 4s steps(30,end) infinite alternate;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 250px }
+}
+
+.hero-img img {
+    width: 350px;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    transition: 0.4s;
+}
+
+.hero-img img:hover {
+    transform: scale(1.05);
+}
+
+/* Social */
+.social a {
+    margin: 10px;
+    font-size: 20px;
+    color: white;
+}
+
+/* Section */
+section {
+    width: 85%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 0.8s;
+}
+
+section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Skills */
+.skill {
+    margin: 10px 0;
+}
+
+.bar {
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 10px;
+    width: 0;
+    background: var(--primary);
+    transition: 2s;
+}
+
+/* Projects */
+.project {
+    padding: 20px;
+    background: rgba(255,255,255,0.3);
+    margin: 15px 0;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: var(--primary);
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: white;
+    padding: 15px;
+}
+
+/* Mobile */
+@media(max-width: 768px){
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<div>Portfolio</div>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+<div class="hero-text">
+<h1>Ankita Pawase</h1>
+<div class="typing">Web Developer | Programmer</div>
+<p>I build modern and responsive websites.</p>
+
+<a href="resume.pdf" download class="btn">Download Resume</a>
+
+<div class="social">
+<a href="#"><i class="fab fa-linkedin"></i></a>
+<a href="#"><i class="fab fa-github"></i></a>
+<a href="#"><i class="fa fa-envelope"></i></a>
+</div>
+</div>
+
+<div class="hero-img">
+<img src="image.png">
+</div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="reveal">
+<h2>About</h2>
+<p>Computer Engineering student passionate about web development.</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="reveal">
+<h2>Skills</h2>
+
+<div class="skill">HTML<div class="bar"><div class="progress" data-width="90%"></div></div></div>
+<div class="skill">CSS<div class="bar"><div class="progress" data-width="85%"></div></div></div>
+<div class="skill">Java<div class="bar"><div class="progress" data-width="75%"></div></div></div>
+<div class="skill">Python<div class="bar"><div class="progress" data-width="80%"></div></div></div>
+<div class="skill">MYSQL<div class="bar"><div class="progress" data-width="80%"></div></div></div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="reveal">
+<h2>Projects</h2>
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>Modern responsive portfolio.</p>
+<a href="#" class="btn">Live</a>
+<a href="#" class="btn">GitHub</a>
+</div>
+
+<div class="project">
+<h3>Multi Unit Converter</h3>
+<p>Built using HTML, CSS, JavaScript,Calculation-based app.</p>
+<a href="#" class="btn">Live</a>
+<a href="#" class="btn">GitHub</a>
+</div>
+
+<div class="project">
+<h3>Built using HTML, CSS, JavaScript
+Features include task management, drag-and-drop, dark mode, local storage, and productivity analytics using Chart.js.
+Deployed on GitHub Pages To-Do App</h3>
+<p></p>
+<a href="#" class="btn">Live</a>
+<a href="#" class="btn">GitHub</a>
+</div>
+
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal">
+<h2>Contact</h2>
+<p>Email: ankitapawase22@gmail.com</p>
+<p>Phone: +91 9096169341</p>
+</section>
+
+<footer>
+<p>© 2026 Ankita Pawase</p>
+</footer>
+
+<script>
+/* Scroll Reveal */
+const sections = document.querySelectorAll(".reveal");
+window.addEventListener("scroll", () => {
+sections.forEach(sec => {
+if(sec.getBoundingClientRect().top < window.innerHeight - 100){
+sec.classList.add("show");
+}
+});
+});
+
+/* Skills Animation */
+window.addEventListener("scroll", () => {
+document.querySelectorAll(".progress").forEach(bar => {
+if(bar.getBoundingClientRect().top < window.innerHeight){
+bar.style.width = bar.getAttribute("data-width");
+}
+});
+});
+
+/* Active Navbar */
+const navLinks = document.querySelectorAll("nav a");
+
+window.addEventListener("scroll", () => {
+let fromTop = window.scrollY;
+
+navLinks.forEach(link => {
+let section = document.querySelector(link.getAttribute("href"));
+if(section.offsetTop <= fromTop + 100 &&
+section.offsetTop + section.offsetHeight > fromTop){
+link.classList.add("active");
+} else {
+link.classList.remove("active");
+}
+});
+});
+</script>
+
+</body>
+</html>
